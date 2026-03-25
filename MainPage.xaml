@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#000000">
+
+    <Grid RowDefinitions="*,Auto">
+        <Grid Grid.Row="0" BackgroundColor="#000000" Padding="24,0">
+            <Label x:Name="displayLabel"
+                   Text="0"
+                   FontSize="72"
+                   TextColor="#FFFFFF"
+                   HorizontalOptions="End"
+                   VerticalOptions="End"
+                   Margin="0,0,0,24"
+                   LineBreakMode="NoWrap"/>
+        </Grid>
+            
+        <Grid Grid.Row="1"
+              RowDefinitions="80,80,80,80,80"
+              ColumnDefinitions="*,*,*,*"
+              RowSpacing="2"
+              ColumnSpacing="2"
+              BackgroundColor="#000000">
+                
+            <Button Grid.Row="0" Grid.Column="0"
+                    Text="/"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#FFA500"
+                    Clicked="OnOperatorClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="0" Grid.Column="1"
+                    Text="C"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnClearClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="0" Grid.Column="2"
+                    Grid.ColumnSpan="2"
+                    Text="DEL"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnDeleteClicked"
+                    CornerRadius="0"/>
+            
+            <Button Grid.Row="1" Grid.Column="0"
+                    Text="x"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#FFA500"
+                    Clicked="OnOperatorClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="1" Grid.Column="1"
+                    Text="7"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="1" Grid.Column="2"
+                    Text="8"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="1" Grid.Column="3"
+                    Text="9"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+            
+            <Button Grid.Row="2" Grid.Column="0"
+                    Text="-"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#FFA500"
+                    Clicked="OnOperatorClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="2" Grid.Column="1"
+                    Text="4"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="2" Grid.Column="2"
+                    Text="5"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="2" Grid.Column="3"
+                    Text="6"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+            
+            <Button Grid.Row="3" Grid.Column="0"
+                    Text="+"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#FFA500"
+                    Clicked="OnOperatorClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="3" Grid.Column="1"
+                    Text="1"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="3" Grid.Column="2"
+                    Text="2"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="3" Grid.Column="3"
+                    Text="3"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+            
+            <Button Grid.Row="4" Grid.Column="0"
+                    Text="="
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#FFA500"
+                    Clicked="OnEqualsClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="4" Grid.Column="1"
+                    Grid.ColumnSpan="2"
+                    Text="0"
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnNumberClicked"
+                    CornerRadius="0"/>
+
+            <Button Grid.Row="4" Grid.Column="3"
+                    Text="."
+                    FontSize="28"
+                    TextColor="#FFFFFF"
+                    BackgroundColor="#808080"
+                    Clicked="OnDecimalClicked"
+                    CornerRadius="0"/>
+
+        </Grid>
+    </Grid>
+</ContentPage>
